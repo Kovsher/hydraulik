@@ -21,13 +21,14 @@ open -a "Google Chrome" http://localhost:3039
 - `scripts/works.py` is the source of truth for the portfolio (29 jobs: 7 photo sets + 22 reels). Titles/notes are translations of his own captions. `feature=True` jobs lead, in file order (home shows the first 8).
 - `research/ig.json` + `research/captions.txt` = scraped IG (157 own posts, 2026-11-28). Raw media was deleted after building; to add jobs, re-capture IG (Playwright graphql interception), run `scripts/fetch_covers.py`, edit `works.py`, `build.py`, delete `research/stage`.
 - Brand names appear as text only, never logos.
+- Hero footage is stock (Pexels, free licence), not the client: the user asked for "a team of plumbers at work" there (2026-11-28) instead of the abstract water video.
 
 ## Structure
 ```
 src/middleware.ts          language redirect + 404 rewrite (known pages list: PAGES)
 src/app/[lang]/            layout (root <html>), page (home), services, works, about, contact, e404
 src/app/api/lead           → Telegram (TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID) or { fallback: "whatsapp" }
-src/components/home        Hero (water video + phone with latest reel), Manifest (word scrub + facts), Flow (sticky SVG plumbing blueprint, water fills per step), ServicesStack (stacking cards), Process (sticky photos), AboutTeaser
+src/components/home        Hero (Pexels montage of plumbers at work — `scripts/build_hero.sh`, REC/viewfinder HUD with scene captions synced to `CUTS` — + phone with latest reel), Manifest (word scrub + facts), Flow (sticky SVG plumbing blueprint, water fills per step), ServicesStack (stacking cards), Process (sticky photos), AboutTeaser
 src/components             Header (lang switch), Footer, Intro (S-pipe curtain), LeadForm/LeadModal (LeadButton opens it), MobileBar, Works (grid + hover video + lightbox), Shared (Marquee, Words, PageHero, ContactBand), WaterCaustics (WebGL), Faq
 src/lib                    i18n, copy, site (contacts), content (works.json), motion
 ```

@@ -63,6 +63,14 @@ export const home = {
     "Від заміни змішувача чи засмічення до ремонту санвузла під ключ. Консультація, закупівля матеріалу та гарантія на виконані роботи.",
     "From a new faucet or a blocked drain to a turnkey bathroom. Advice, materials bought for you and a warranty on the work.",
   ),
+  onSite: L("Na obiekcie · Warszawa", "На объекте · Варшава", "На об'єкті · Варшава", "On site · Warsaw"),
+  heroScenes: [
+    L("Cięcie rur na budowie", "Резка труб на объекте", "Різання труб на об'єкті", "Cutting pipes on site"),
+    L("Montaż instalacji", "Монтаж трубопровода", "Монтаж трубопроводу", "Fitting the pipework"),
+    L("Podłączenie pod zlewem", "Подключение под мойкой", "Підключення під мийкою", "Hooking up under the sink"),
+    L("Przycinanie rury na wymiar", "Распил трубы по размеру", "Розпил труби в розмір", "Cutting pipe to size"),
+    L("Naprawa armatury", "Ремонт арматуры", "Ремонт арматури", "Fixing the fittings"),
+  ],
   heroReel: L("Świeża realizacja", "Свежая работа", "Свіжа робота", "Latest job"),
   manifestEyebrow: L("Cześć, jestem Siarhei", "Привет, я Сергей", "Привіт, я Сергій", "Hi, I'm Siarhei"),
   manifest: L(

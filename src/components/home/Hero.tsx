@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { home, ui } from "@/lib/copy";
 import type { Lang } from "@/lib/i18n";
 import { reducedMotion, useScrollProgress } from "@/lib/motion";
@@ -9,27 +9,64 @@ import { Icon } from "../Icons";
 import { LeadButton } from "../LeadModal";
 import { Words } from "../Shared";
 
-/** Full-screen water, words rising, and a "phone" playing the latest reel. Shrinks into a card on scroll. */
+/**
+ * Seconds where each scene of /media/hero-site.mp4 takes over (middle of each crossfade).
+ * The montage is built in scripts/build_hero.sh: 5 clips × 4.5 s, 0.8 s crossfades, 19.3 s total.
+ */
+const CUTS = [0, 4.1, 7.8, 11.5, 15.2];
+const LENGTH = 19.3;
+
+const pad = (n: number) => String(Math.floor(n)).padStart(2, "0");
+
+/** Documentary-style opening: plumbers at work on site, viewfinder frame, scene captions synced to the footage. */
 export function Hero({ lang }: { lang: Lang }) {
   const root = useRef<HTMLElement>(null);
-  const water = useRef<HTMLVideoElement>(null);
+  const video = useRef<HTMLVideoElement>(null);
   const phone = useRef<HTMLAnchorElement>(null);
+  const bars = useRef<HTMLDivElement>(null);
+  const clock = useRef<HTMLSpanElement>(null);
+  const [scene, setScene] = useState(0);
 
   useScrollProgress(root, (p) => root.current?.style.setProperty("--p", p.toFixed(4)));
 
+  // Pick the file for the screen, start playback, and drive captions + progress bars from currentTime.
   useEffect(() => {
-    const v = water.current;
+    const v = video.current;
     if (!v) return;
-    if (reducedMotion()) {
-      v.removeAttribute("autoplay");
-      v.pause();
-      return;
-    }
+    if (reducedMotion()) return;
+    v.src = window.matchMedia("(max-width: 700px)").matches ? "/media/hero-site-sm.mp4" : "/media/hero-site.mp4";
     const ready = () => v.classList.add("is-ready");
-    if (v.readyState >= 3) ready();
-    v.addEventListener("canplay", ready);
+    v.addEventListener("playing", ready);
     v.play().catch(() => {});
-    return () => v.removeEventListener("canplay", ready);
+
+    let raf = 0;
+    let last = -1;
+    const tick = () => {
+      raf = requestAnimationFrame(tick);
+      const t = v.currentTime;
+      let i = CUTS.length - 1;
+      while (i > 0 && t < CUTS[i]) i--;
+      if (i !== last) {
+        last = i;
+        setScene(i);
+      }
+      const end = CUTS[i + 1] ?? LENGTH;
+      bars.current?.style.setProperty("--k", Math.min(1, (t - CUTS[i]) / (end - CUTS[i])).toFixed(3));
+      if (clock.current) clock.current.textContent = `00:${pad(t)}:${pad((t % 1) * 25)}`;
+    };
+    const io = new IntersectionObserver(([e]) => {
+      cancelAnimationFrame(raf);
+      if (e.isIntersecting) {
+        v.play().catch(() => {});
+        raf = requestAnimationFrame(tick);
+      } else v.pause();
+    });
+    io.observe(v);
+    return () => {
+      cancelAnimationFrame(raf);
+      io.disconnect();
+      v.removeEventListener("playing", ready);
+    };
   }, []);
 
   // Phone card tilts toward the cursor.
@@ -58,9 +95,41 @@ export function Hero({ lang }: { lang: Lang }) {
     <section className="hero" ref={root}>
       <div className="hero-sticky">
         <div className="hero-media">
-          <video ref={water} className="hero-video" src="/media/water.mp4" poster="/media/water-poster.webp" autoPlay muted loop playsInline preload="auto" aria-hidden="true" />
+          <video ref={video} className="hero-video" poster="/media/hero-site-poster.webp" muted loop playsInline preload="none" aria-hidden="true" />
           <div className="hero-shade" aria-hidden="true" />
-          <div className="hero-grid" aria-hidden="true" />
+          <div className="hero-scan" aria-hidden="true" />
+        </div>
+
+        <div className="hero-frame" aria-hidden="true">
+          <i />
+          <i />
+          <i />
+          <i />
+        </div>
+
+        <div className="hero-hud fade-up" style={{ "--fd": "0.9s" } as React.CSSProperties} aria-hidden="true">
+          <div className="hero-hud-top">
+            <span className="hero-rec">
+              <i /> REC
+            </span>
+            <span className="mono">{home.onSite[lang]}</span>
+            <span className="mono hero-clock" ref={clock}>
+              00:00:00
+            </span>
+          </div>
+          <div className="hero-scenes" ref={bars}>
+            <div className="hero-scene-text">
+              <span className="mono">
+                {pad(scene + 1)} / {pad(CUTS.length)}
+              </span>
+              <strong key={scene}>{home.heroScenes[scene][lang]}</strong>
+            </div>
+            <div className="hero-bars">
+              {CUTS.map((c, i) => (
+                <i key={c} className={i < scene ? "is-done" : i === scene ? "is-now" : undefined} />
+              ))}
+            </div>
+          </div>
         </div>
 
         <div className="container hero-content">
@@ -102,10 +171,6 @@ export function Hero({ lang }: { lang: Lang }) {
             </span>
           </span>
         </a>
-
-        <span className="hero-scroll" aria-hidden="true">
-          <span />
-        </span>
       </div>
     </section>
   );

@@ -251,19 +251,45 @@ html.no-intro { --intro: 0s; }
 .hero { --p: 0; position: relative; height: 160svh; background: var(--bg); }
 .hero-sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .hero-media {
-  position: absolute; inset: 0; background: #01040e url("/media/water-poster.webp") center / cover;
+  position: absolute; inset: 0; background: #01040e url("/media/hero-site-poster.webp") center / cover;
   clip-path: inset(calc(var(--p) * 6%) calc(var(--p) * 4%) round calc(var(--p) * 36px));
   transform: scale(calc(1.06 - var(--p) * 0.06));
 }
-.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s; filter: saturate(1.15) hue-rotate(8deg); }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.4s; }
 .hero-video.is-ready { opacity: 1; }
 .hero-shade {
   position: absolute; inset: 0;
   background:
-    linear-gradient(180deg, rgba(2, 4, 10, 0.75) 0%, rgba(2, 4, 10, 0.25) 30%, rgba(2, 4, 10, 0.3) 55%, rgba(2, 4, 10, 0.95) 100%),
-    linear-gradient(90deg, rgba(2, 4, 10, 0.85) 0%, rgba(2, 4, 10, 0.35) 55%, rgba(2, 4, 10, 0.15) 100%);
+    linear-gradient(180deg, rgba(2, 4, 10, 0.7) 0%, rgba(2, 4, 10, 0.1) 26%, rgba(2, 4, 10, 0.25) 55%, rgba(2, 4, 10, 0.96) 100%),
+    linear-gradient(90deg, rgba(2, 4, 10, 0.8) 0%, rgba(2, 4, 10, 0.32) 50%, rgba(2, 4, 10, 0) 100%),
+    linear-gradient(0deg, rgba(20, 50, 140, 0.12), rgba(20, 50, 140, 0.12));
 }
-.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(140, 175, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(140, 175, 255, 0.05) 1px, transparent 1px); background-size: 64px 64px; mask-image: radial-gradient(80% 70% at 30% 60%, #000, transparent); -webkit-mask-image: radial-gradient(80% 70% at 30% 60%, #000, transparent); }
+.hero-scan { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px); mix-blend-mode: overlay; pointer-events: none; }
+.hero-frame { position: absolute; z-index: 2; inset: calc(var(--header-h) + 14px) 18px 18px; pointer-events: none; opacity: calc(1 - var(--p) * 3); }
+.hero-frame i { position: absolute; width: 26px; height: 26px; border: 0 solid rgba(200, 220, 255, 0.55); }
+.hero-frame i:nth-child(1) { left: 0; top: 0; border-width: 1.5px 0 0 1.5px; }
+.hero-frame i:nth-child(2) { right: 0; top: 0; border-width: 1.5px 1.5px 0 0; }
+.hero-frame i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 1.5px 1.5px; }
+.hero-frame i:nth-child(4) { right: 0; bottom: 0; border-width: 0 1.5px 1.5px 0; }
+.hero-hud {
+  position: absolute; z-index: 3; top: calc(var(--header-h) + 36px); right: max(calc(var(--gutter) + 18px), calc((100vw - var(--maxw)) / 2 + var(--gutter)));
+  width: min(360px, 34vw); display: grid; gap: 18px; transform: translateY(calc(var(--p) * -60px));
+}
+.hero-hud-top { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+.hero-hud-top .mono { color: rgba(220, 232, 255, 0.85); font-size: 11px; }
+.hero-rec { display: inline-flex; align-items: center; gap: 7px; font-family: var(--font-mono), monospace; font-size: 11px; letter-spacing: 0.1em; color: #fff; }
+.hero-rec i { width: 8px; height: 8px; border-radius: 50%; background: #ff3b3b; box-shadow: 0 0 10px #ff3b3b; animation: rec 1.4s steps(2, jump-none) infinite; }
+@keyframes rec { 50% { opacity: 0.2; } }
+.hero-clock { font-variant-numeric: tabular-nums; min-width: 72px; text-align: right; }
+.hero-scenes { --k: 0; display: grid; gap: 12px; padding: 16px 18px; border-radius: 18px; background: rgba(3, 8, 22, 0.5); border: 1px solid rgba(160, 190, 255, 0.18); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.hero-scene-text { display: grid; gap: 4px; min-height: 52px; }
+.hero-scene-text strong { font-family: var(--font-display), sans-serif; font-weight: 400; font-size: 20px; letter-spacing: -0.02em; line-height: 1.2; animation: sceneIn 0.7s var(--ease); }
+@keyframes sceneIn { from { opacity: 0; transform: translateY(10px); filter: blur(4px); } }
+.hero-bars { display: flex; gap: 5px; }
+.hero-bars i { position: relative; flex: 1; height: 2px; border-radius: 2px; background: rgba(255, 255, 255, 0.2); overflow: hidden; }
+.hero-bars i::after { content: ""; position: absolute; inset: 0; background: #fff; transform-origin: left; transform: scaleX(0); }
+.hero-bars i.is-done::after { transform: none; }
+.hero-bars i.is-now::after { transform: scaleX(var(--k)); background: var(--aqua); }
 .hero-content {
   position: relative; z-index: 2; height: 100%; display: flex; flex-direction: column; justify-content: flex-end;
   padding-top: var(--header-h); padding-bottom: clamp(34px, 6vh, 64px);
@@ -645,7 +671,9 @@ html.no-intro { --intro: 0s; }
 @media (max-width: 1040px) {
   .header-phone { display: none; }
   .hero-bottom { max-width: none; }
-  .hero-phone { width: 150px; top: calc(var(--header-h) + 16px); bottom: auto; }
+  .hero-phone { display: none; }
+  .hero-hud { left: calc(var(--gutter) + 14px); right: calc(var(--gutter) + 14px); width: auto; top: calc(var(--header-h) + 30px); }
+  .hero-hud-top { justify-content: flex-start; }
   .hero-phone-top { display: none; }
   .hero-phone-cap { padding: 7px 9px; border-radius: 12px; }
   .hero-phone-cap .mono { font-size: 9px; }
@@ -686,10 +714,13 @@ html.no-intro { --intro: 0s; }
   .header-cta, .lang { display: none; }
   .hero { height: 140svh; }
   .hero-title { font-size: clamp(46px, 14.5vw, 80px); }
-  .hero-phone { width: 112px; right: var(--gutter); }
+  .hero-scenes { padding: 12px 14px; }
+  .hero-scene-text { min-height: 0; }
+  .hero-scene-text strong { font-size: 16px; }
+  .hero-frame { inset: calc(var(--header-h) + 10px) 10px 10px; }
   .hero-actions { width: 100%; }
   .hero-actions .btn { flex: 1 1 auto; }
-  .hero-badge { font-size: 10px; max-width: calc(100% - 130px); }
+  .hero-badge { font-size: 10px; }
   .facts { grid-template-columns: 1fr 1fr; }
   .facts li:nth-child(odd) { border-left: 0; padding-left: 0; }
   .facts li:nth-child(4) { border-left: 1px solid var(--line); padding-left: clamp(14px, 1.6vw, 24px); }
