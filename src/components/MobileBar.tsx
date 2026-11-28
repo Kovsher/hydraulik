@@ -24,7 +24,7 @@ export function MobileBar({ lang }: { lang: Lang }) {
       }
       setFormVisible(seen.size > 0);
     });
-    const watch = () => document.querySelectorAll(".contact-band, .footer").forEach((el) => io.observe(el));
+    const watch = () => document.querySelectorAll(".contact-band, .contact-page, .footer").forEach((el) => io.observe(el));
     watch();
     const mo = new MutationObserver(watch);
     mo.observe(document.body, { childList: true, subtree: true });
