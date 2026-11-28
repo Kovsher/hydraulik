@@ -1,0 +1,1048 @@
+{
+ "categories": {
+  "bathroom": {
+   "pl": "Łazienki pod klucz",
+   "ru": "Санузлы под ключ",
+   "uk": "Санвузли під ключ",
+   "en": "Turnkey bathrooms"
+  },
+  "showers": {
+   "pl": "Kabiny i prysznice",
+   "ru": "Душевые",
+   "uk": "Душові",
+   "en": "Showers"
+  },
+  "mixers": {
+   "pl": "Baterie i armatura",
+   "ru": "Смесители и сантехприборы",
+   "uk": "Змішувачі та сантехприлади",
+   "en": "Faucets & fixtures"
+  },
+  "toilets": {
+   "pl": "WC i stelaże",
+   "ru": "Унитазы и инсталляции",
+   "uk": "Унітази та інсталяції",
+   "en": "Toilets & frames"
+  },
+  "pipes": {
+   "pl": "Rury i kanalizacja",
+   "ru": "Трубы и канализация",
+   "uk": "Труби та каналізація",
+   "en": "Pipes & drains"
+  },
+  "heating": {
+   "pl": "Grzejniki i ogrzewanie",
+   "ru": "Радиаторы и отопление",
+   "uk": "Радіатори та опалення",
+   "en": "Radiators & heating"
+  },
+  "water": {
+   "pl": "Filtry i uzdatnianie wody",
+   "ru": "Фильтры и подготовка воды",
+   "uk": "Фільтри та підготовка води",
+   "en": "Water filters & softening"
+  },
+  "kitchen": {
+   "pl": "Kuchnia i AGD",
+   "ru": "Кухня и техника",
+   "uk": "Кухня та техніка",
+   "en": "Kitchen & appliances"
+  }
+ },
+ "works": [
+  {
+   "slug": "lazienka-przed-po",
+   "kind": "photos",
+   "cat": "bathroom",
+   "title": {
+    "pl": "Łazienka: jak było — jak jest",
+    "ru": "Ванная: было — стало",
+    "uk": "Ванна: було — стало",
+    "en": "Bathroom: before and after"
+   },
+   "note": {
+    "pl": "Od surowych ścian i rozprowadzenia rur do zielonych wanien wolnostojących ze złotą armaturą.",
+    "ru": "От голых стен и разводки труб до зелёных отдельностоящих ванн с золотой арматурой.",
+    "uk": "Від голих стін і розведення труб до зелених окремостоячих ванн із золотою арматурою.",
+    "en": "From bare walls and pipe runs to green freestanding tubs with gold fittings."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/p/CvUGIeDsgdF/",
+   "date": 1690703963,
+   "images": [
+    {
+     "src": "/media/works/lazienka-przed-po/01.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/lazienka-przed-po/02.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/lazienka-przed-po/03.webp",
+     "w": 1200,
+     "h": 1495
+    },
+    {
+     "src": "/media/works/lazienka-przed-po/04.webp",
+     "w": 1200,
+     "h": 1500
+    }
+   ]
+  },
+  {
+   "slug": "zlote-kabiny",
+   "kind": "photos",
+   "cat": "showers",
+   "title": {
+    "pl": "Kabiny prysznicowe w złocie",
+    "ru": "Душевые кабины в золоте",
+    "uk": "Душові кабіни в золоті",
+    "en": "Gold-framed shower enclosures"
+   },
+   "note": {
+    "pl": "Montaż kabin prysznicowych o dowolnej złożoności i dowolnej wielkości.",
+    "ru": "Монтаж душевых кабин любой сложности и любого размера.",
+    "uk": "Монтаж душових кабін будь-якої складності та будь-якого розміру.",
+    "en": "Shower enclosures of any complexity and any size."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/p/CwPIjDYMpx1/",
+   "date": 1692684941,
+   "images": [
+    {
+     "src": "/media/works/zlote-kabiny/01.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/zlote-kabiny/02.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/zlote-kabiny/03.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/zlote-kabiny/04.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/zlote-kabiny/05.webp",
+     "w": 1200,
+     "h": 1500
+    }
+   ]
+  },
+  {
+   "slug": "etapy-lazienki",
+   "kind": "photos",
+   "cat": "bathroom",
+   "title": {
+    "pl": "Hydraulika w remoncie łazienki — etapy",
+    "ru": "Сантехника в ремонте санузла — по этапам",
+    "uk": "Сантехніка в ремонті санвузла — поетапно",
+    "en": "Plumbing in a bathroom renovation, step by step"
+   },
+   "note": {
+    "pl": "Jak wygląda hydrauliczna część remontu łazienki: od rozprowadzenia do gotowej kabiny i WC.",
+    "ru": "Как проходит сантехническая часть ремонта санузла: от разводки до готовой кабины и унитаза.",
+    "uk": "Як проходить сантехнічна частина ремонту санвузла: від розведення до готової кабіни й унітаза.",
+    "en": "How the plumbing side of a bathroom renovation goes: from pipe runs to the finished shower and WC."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/p/DBLVdNyIIIX/",
+   "date": 1729064713,
+   "images": [
+    {
+     "src": "/media/works/etapy-lazienki/01.webp",
+     "w": 720,
+     "h": 900
+    },
+    {
+     "src": "/media/works/etapy-lazienki/02.webp",
+     "w": 720,
+     "h": 900
+    },
+    {
+     "src": "/media/works/etapy-lazienki/03.webp",
+     "w": 720,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "slug": "szafka-umywalka",
+   "kind": "photos",
+   "cat": "mixers",
+   "title": {
+    "pl": "Szafka z umywalką — nowe mocowanie",
+    "ru": "Тумба с умывальником — новое крепление",
+    "uk": "Тумба з умивальником — нове кріплення",
+    "en": "Vanity unit — re-mounted properly"
+   },
+   "note": {
+    "pl": "Szafka odpadła: cały ciężar wisiał na słabych uchwytach. Zamontowałem porządne mocowania do umywalki.",
+    "ru": "Отвалилась тумба: вся нагрузка приходилась на слабые крепления. Переделал на нормальные крепления для умывальника.",
+    "uk": "Відпала тумба: усе навантаження трималося на слабких кріпленнях. Переробив на нормальні кріплення для умивальника.",
+    "en": "The vanity had fallen off — all the weight hung on weak brackets. Re-mounted it on proper basin fixings."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/p/C4s_AgSITvU/",
+   "date": 1710866442,
+   "images": [
+    {
+     "src": "/media/works/szafka-umywalka/01.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/szafka-umywalka/02.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/szafka-umywalka/03.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/szafka-umywalka/04.webp",
+     "w": 1200,
+     "h": 1500
+    }
+   ]
+  },
+  {
+   "slug": "obwiazka-bojlera",
+   "kind": "photos",
+   "cat": "heating",
+   "title": {
+    "pl": "Nowa obwiązka bojlera",
+    "ru": "Переделка обвязки бойлера",
+    "uk": "Переробка обв'язки бойлера",
+    "en": "Water heater pipework redone"
+   },
+   "note": {
+    "pl": "Zawory spustowe i śrubunki, żeby bojler można było później łatwo obsłużyć lub wymienić.",
+    "ru": "Краны для слива и американки, чтобы в дальнейшем бойлер можно было легко обслужить или заменить.",
+    "uk": "Крани для зливу та американки, щоб надалі бойлер можна було легко обслуговувати або замінити.",
+    "en": "Drain valves and unions so the heater can be serviced or swapped easily later."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/p/DGfz6Z-IARi/",
+   "date": 1740489188,
+   "images": [
+    {
+     "src": "/media/works/obwiazka-bojlera/01.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/obwiazka-bojlera/02.webp",
+     "w": 720,
+     "h": 900
+    }
+   ]
+  },
+  {
+   "slug": "naprawa-kabiny",
+   "kind": "photos",
+   "cat": "showers",
+   "title": {
+    "pl": "Naprawa kabiny prysznicowej",
+    "ru": "Ремонт душевой кабины",
+    "uk": "Ремонт душової кабіни",
+    "en": "Shower enclosure repair"
+   },
+   "note": {
+    "pl": "Naprawa kabiny prysznicowej w nowoczesnej łazience.",
+    "ru": "Ремонт душевой кабины в современном санузле.",
+    "uk": "Ремонт душової кабіни в сучасному санвузлі.",
+    "en": "Repairing a shower enclosure in a modern bathroom."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/p/CylTUo3rPJ6/",
+   "date": 1697723755,
+   "images": [
+    {
+     "src": "/media/works/naprawa-kabiny/01.webp",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "src": "/media/works/naprawa-kabiny/02.webp",
+     "w": 480,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "slug": "grzejniki",
+   "kind": "photos",
+   "cat": "heating",
+   "title": {
+    "pl": "Wymiana i przenoszenie grzejników",
+    "ru": "Замена и перенос радиаторов",
+    "uk": "Заміна та перенесення радіаторів",
+    "en": "Radiator replacement and relocation"
+   },
+   "note": {
+    "pl": "Wymiana i przeniesienie wszelkiego rodzaju grzejników.",
+    "ru": "Замена и перенос радиаторов любого типа.",
+    "uk": "Заміна та перенесення радіаторів будь-якого типу.",
+    "en": "Replacing and moving radiators of any type."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/p/CwpThOfLrJj/",
+   "date": 1693563109,
+   "images": [
+    {
+     "src": "/media/works/grzejniki/01.webp",
+     "w": 1200,
+     "h": 1495
+    },
+    {
+     "src": "/media/works/grzejniki/02.webp",
+     "w": 1200,
+     "h": 1500
+    }
+   ]
+  },
+  {
+   "slug": "zlota-armatura",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Armatura w kolorze złota",
+    "ru": "Сантехника в золотом цвете",
+    "uk": "Сантехніка в золотому кольорі",
+    "en": "Gold-finish fixtures"
+   },
+   "note": {
+    "pl": "Naprawa armatury w kolorze złota.",
+    "ru": "Ремонт сантехники в золотом цвете.",
+    "uk": "Ремонт сантехніки в золотому кольорі.",
+    "en": "Repairing gold-finish fixtures."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/Dfpi_8NN3ta/",
+   "date": 1794503127,
+   "images": [
+    {
+     "src": "/media/works/zlota-armatura/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/zlota-armatura/clip.mp4",
+   "videoMB": 2.54
+  },
+  {
+   "slug": "czarny-grzejnik",
+   "kind": "reel",
+   "cat": "heating",
+   "title": {
+    "pl": "Czarny grzejnik na panelu z drewna",
+    "ru": "Чёрный радиатор на деревянной панели",
+    "uk": "Чорний радіатор на дерев'яній панелі",
+    "en": "Black radiator on a wooden panel"
+   },
+   "note": {
+    "pl": "Montaż czarnego grzejnika na dekoracyjnym panelu drewnianym.",
+    "ru": "Монтаж чёрного радиатора на деревянную декоративную панель.",
+    "uk": "Монтаж чорного радіатора на дерев'яну декоративну панель.",
+    "en": "Mounting a black radiator on a decorative wooden panel."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/Df2nH8wNWE4/",
+   "date": 1794941795,
+   "images": [
+    {
+     "src": "/media/works/czarny-grzejnik/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/czarny-grzejnik/clip.mp4",
+   "videoMB": 2.91
+  },
+  {
+   "slug": "deszczownia-grohe",
+   "kind": "reel",
+   "cat": "showers",
+   "title": {
+    "pl": "Wymiana deszczowni GROHE",
+    "ru": "Замена душевой стойки GROHE",
+    "uk": "Заміна душової стійки GROHE",
+    "en": "GROHE shower column swap"
+   },
+   "note": {
+    "pl": "Wymiana kolumny prysznicowej GROHE.",
+    "ru": "Замена душевой стойки GROHE.",
+    "uk": "Заміна душової стійки GROHE.",
+    "en": "Replacing a GROHE shower column."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/De9nQXBt4bw/",
+   "date": 1793028985,
+   "images": [
+    {
+     "src": "/media/works/deszczownia-grohe/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/deszczownia-grohe/clip.mp4",
+   "videoMB": 2.49
+  },
+  {
+   "slug": "grzejnik-lazienkowy",
+   "kind": "reel",
+   "cat": "heating",
+   "title": {
+    "pl": "Wymiana grzejnika łazienkowego",
+    "ru": "Замена полотенцесушителя",
+    "uk": "Заміна рушникосушки",
+    "en": "Towel rail replacement"
+   },
+   "note": {
+    "pl": "Wymiana grzejnika drabinkowego w łazience.",
+    "ru": "Замена полотенцесушителя в ванной.",
+    "uk": "Заміна рушникосушки у ванній.",
+    "en": "Swapping a bathroom towel rail."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DeOiHWGtB28/",
+   "date": 1791449230,
+   "images": [
+    {
+     "src": "/media/works/grzejnik-lazienkowy/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/grzejnik-lazienkowy/clip.mp4",
+   "videoMB": 1.73
+  },
+  {
+   "slug": "nowa-kabina",
+   "kind": "reel",
+   "cat": "showers",
+   "title": {
+    "pl": "Nowa kabina zamiast starej",
+    "ru": "Новая душевая кабина вместо старой",
+    "uk": "Нова душова кабіна замість старої",
+    "en": "New shower enclosure for an old one"
+   },
+   "note": {
+    "pl": "Wymieniam starą kabinę prysznicową na nową.",
+    "ru": "Меняю старую душевую кабину на новую.",
+    "uk": "Міняю стару душову кабіну на нову.",
+    "en": "Replacing an old shower enclosure with a new one."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/Ddv0UgVNPwk/",
+   "date": 1790418720,
+   "images": [
+    {
+     "src": "/media/works/nowa-kabina/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/nowa-kabina/clip.mp4",
+   "videoMB": 3.35
+  },
+  {
+   "slug": "wc-podwieszane-grohe",
+   "kind": "reel",
+   "cat": "toilets",
+   "title": {
+    "pl": "WC podwieszane GROHE",
+    "ru": "Подвесной унитаз GROHE",
+    "uk": "Підвісний унітаз GROHE",
+    "en": "GROHE wall-hung toilet"
+   },
+   "note": {
+    "pl": "Montaż podwieszanej miski z deską i przyciskiem GROHE.",
+    "ru": "Установка подвесного унитаза с крышкой и кнопкой GROHE.",
+    "uk": "Встановлення підвісного унітаза з кришкою та кнопкою GROHE.",
+    "en": "Installing a wall-hung bowl with a GROHE seat and flush plate."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/Dc0b_8ktfk5/",
+   "date": 1788426359,
+   "images": [
+    {
+     "src": "/media/works/wc-podwieszane-grohe/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/wc-podwieszane-grohe/clip.mp4",
+   "videoMB": 2.96
+  },
+  {
+   "slug": "filtry-wody-pitnej",
+   "kind": "reel",
+   "cat": "water",
+   "title": {
+    "pl": "Filtry do wody pitnej",
+    "ru": "Фильтры для питьевой воды",
+    "uk": "Фільтри для питної води",
+    "en": "Drinking-water filters"
+   },
+   "note": {
+    "pl": "Montaż filtrów do wody pitnej w Warszawie.",
+    "ru": "Устанавливаю фильтры для питьевой воды в Варшаве.",
+    "uk": "Встановлюю фільтри для питної води у Варшаві.",
+    "en": "Fitting drinking-water filters in Warsaw."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/DbK6ua8NKC1/",
+   "date": 1784885381,
+   "images": [
+    {
+     "src": "/media/works/filtry-wody-pitnej/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/filtry-wody-pitnej/clip.mp4",
+   "videoMB": 2.87
+  },
+  {
+   "slug": "nowe-mieszkanie-kan-therm",
+   "kind": "reel",
+   "cat": "pipes",
+   "title": {
+    "pl": "Instalacja w nowym mieszkaniu",
+    "ru": "Сантехника в новостройке",
+    "uk": "Сантехніка в новобудові",
+    "en": "Plumbing in a new-build flat"
+   },
+   "note": {
+    "pl": "Prace wykonane na systemie KAN-therm używanym przez dewelopera, profesjonalnym narzędziem.",
+    "ru": "Работы выполнены материалом KAN-therm, который использует застройщик, и профессиональным инструментом.",
+    "uk": "Роботи виконано матеріалом KAN-therm, який використовує забудовник, і професійним інструментом.",
+    "en": "Done on the developer's own KAN-therm system with professional tools."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DZMmSqLtzGC/",
+   "date": 1780647232,
+   "images": [
+    {
+     "src": "/media/works/nowe-mieszkanie-kan-therm/cover.webp",
+     "w": 640,
+     "h": 1136
+    }
+   ],
+   "video": "/media/works/nowe-mieszkanie-kan-therm/clip.mp4",
+   "videoMB": 2.43
+  },
+  {
+   "slug": "old-england",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Prysznic i WC w stylu Old England",
+    "ru": "Душевая система и унитаз в стиле Old England",
+    "uk": "Душова система та унітаз у стилі Old England",
+    "en": "Old England-style shower and WC"
+   },
+   "note": {
+    "pl": "System prysznicowy i toaleta w stylu retro.",
+    "ru": "Душевая система и унитаз в стиле ретро.",
+    "uk": "Душова система та унітаз у стилі ретро.",
+    "en": "A retro shower system and toilet."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DYhCCQUtc3i/",
+   "date": 1779185066,
+   "images": [
+    {
+     "src": "/media/works/old-england/cover.webp",
+     "w": 640,
+     "h": 1136
+    }
+   ],
+   "video": "/media/works/old-england/clip.mp4",
+   "videoMB": 2.35
+  },
+  {
+   "slug": "mlynek-odpadow",
+   "kind": "reel",
+   "cat": "kitchen",
+   "title": {
+    "pl": "Młynek do odpadów",
+    "ru": "Измельчитель пищевых отходов",
+    "uk": "Подрібнювач харчових відходів",
+    "en": "Food waste disposer"
+   },
+   "note": {
+    "pl": "Prawidłowa instalacja młynka do odpadów spożywczych.",
+    "ru": "Правильная установка измельчителя пищевых отходов.",
+    "uk": "Правильне встановлення подрібнювача харчових відходів.",
+    "en": "Installing a food waste disposer the right way."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DUN0tZMDcWf/",
+   "date": 1769950692,
+   "images": [
+    {
+     "src": "/media/works/mlynek-odpadow/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/mlynek-odpadow/clip.mp4",
+   "videoMB": 3.41
+  },
+  {
+   "slug": "stelaz-tece",
+   "kind": "reel",
+   "cat": "pipes",
+   "title": {
+    "pl": "Rozprowadzenie i stelaż TECE",
+    "ru": "Разводка санузла и рама TECE",
+    "uk": "Розведення санвузла та рама TECE",
+    "en": "Pipe runs and a TECE frame"
+   },
+   "note": {
+    "pl": "Rury wody i kanalizacji w łazience z wodnym ogrzewaniem podłogowym oraz stelaż TECE pod WC podwieszane.",
+    "ru": "Разводка воды и канализации в санузле с водяным тёплым полом и рама инсталляции TECE под подвесной унитаз.",
+    "uk": "Розведення води та каналізації в санвузлі з водяною теплою підлогою і рама інсталяції TECE під підвісний унітаз.",
+    "en": "Water and waste runs in a bathroom with underfloor heating, plus a TECE frame for a wall-hung WC."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DPTVcGPjRIW/",
+   "date": 1759398179,
+   "images": [
+    {
+     "src": "/media/works/stelaz-tece/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/stelaz-tece/clip.mp4",
+   "videoMB": 2.63
+  },
+  {
+   "slug": "hansgrohe-polka",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Bateria-półka hansgrohe z termostatem",
+    "ru": "Смеситель-полочка hansgrohe с термостатом",
+    "uk": "Змішувач-поличка hansgrohe з термостатом",
+    "en": "hansgrohe shelf mixer with thermostat"
+   },
+   "note": {
+    "pl": "Wymiana baterii hansgrohe w formie półki z termostatem.",
+    "ru": "Замена смесителя hansgrohe в виде полочки с терморегулятором.",
+    "uk": "Заміна змішувача hansgrohe у вигляді полички з терморегулятором.",
+    "en": "Replacing a hansgrohe shelf-style mixer with a thermostat."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/DCzbC_fIFfJ/",
+   "date": 1732557585,
+   "images": [
+    {
+     "src": "/media/works/hansgrohe-polka/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/hansgrohe-polka/clip.mp4",
+   "videoMB": 1.97
+  },
+  {
+   "slug": "bateria-wiktorianska",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Bateria w stylu wiktoriańskim",
+    "ru": "Смеситель в викторианском стиле",
+    "uk": "Змішувач у вікторіанському стилі",
+    "en": "Victorian-style mixer"
+   },
+   "note": {
+    "pl": "Bateria w stylu wiktoriańskim.",
+    "ru": "Приятный смеситель в викторианском стиле.",
+    "uk": "Гарний змішувач у вікторіанському стилі.",
+    "en": "A handsome Victorian-style mixer."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DHRK1Oeo0aQ/",
+   "date": 1742145668,
+   "images": [
+    {
+     "src": "/media/works/bateria-wiktorianska/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/bateria-wiktorianska/clip.mp4",
+   "videoMB": 1.64
+  },
+  {
+   "slug": "przedszkole-dla-uchodzcow",
+   "kind": "reel",
+   "cat": "bathroom",
+   "title": {
+    "pl": "Łazienka dla przedszkola",
+    "ru": "Санузел для детского сада",
+    "uk": "Санвузол для дитячого садка",
+    "en": "Bathroom for a kindergarten"
+   },
+   "note": {
+    "pl": "Odnowiona łazienka przedszkola w centrum dla uchodźców z Ukrainy.",
+    "ru": "Обновили санузел для детского садика в центре для беженцев.",
+    "uk": "Оновили санвузол для дитячого садочка в центрі для біженців з України.",
+    "en": "Refreshed the bathroom of a kindergarten in a refugee centre."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/CvOyDsDr6av/",
+   "date": 1690526346,
+   "images": [
+    {
+     "src": "/media/works/przedszkole-dla-uchodzcow/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/przedszkole-dla-uchodzcow/clip.mp4",
+   "videoMB": 0.26
+  },
+  {
+   "slug": "kabina-z-brodzikiem",
+   "kind": "reel",
+   "cat": "showers",
+   "title": {
+    "pl": "Kabina z brodzikiem i systemem prysznicowym",
+    "ru": "Кабина с поддоном и душевой системой",
+    "uk": "Кабіна з піддоном і душовою системою",
+    "en": "Enclosure, tray and shower system"
+   },
+   "note": {
+    "pl": "Wymiana kabiny z brodzikiem oraz baterii z systemem prysznicowym.",
+    "ru": "Замена душевой кабины с поддоном и смесителя с душевой системой.",
+    "uk": "Заміна душової кабіни з піддоном і змішувача з душовою системою.",
+    "en": "New enclosure with tray, plus a mixer with a shower system."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DZZ7QxMN0Lt/",
+   "date": 1781093927,
+   "images": [
+    {
+     "src": "/media/works/kabina-z-brodzikiem/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/kabina-z-brodzikiem/clip.mp4",
+   "videoMB": 0.52
+  },
+  {
+   "slug": "lazienka-wanna",
+   "kind": "reel",
+   "cat": "bathroom",
+   "title": {
+    "pl": "Łazienka z wanną wolnostojącą",
+    "ru": "Санузел с отдельностоящей ванной",
+    "uk": "Санвузол з окремостоячою ванною",
+    "en": "Bathroom with a freestanding tub"
+   },
+   "note": {
+    "pl": "Montaż armatury w łazience z wanną wolnostojącą.",
+    "ru": "Монтаж сантехники в санузле с отдельностоящей ванной.",
+    "uk": "Монтаж сантехніки в санвузлі з окремостоячою ванною.",
+    "en": "Fitting out a bathroom with a freestanding tub."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/Cxe7D78Meka/",
+   "date": 1695362405,
+   "images": [
+    {
+     "src": "/media/works/lazienka-wanna/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/lazienka-wanna/clip.mp4",
+   "videoMB": 0.73
+  },
+  {
+   "slug": "ciemna-lazienka",
+   "kind": "reel",
+   "cat": "bathroom",
+   "title": {
+    "pl": "Ciemna łazienka z wanną",
+    "ru": "Тёмный санузел с ванной",
+    "uk": "Темний санвузол з ванною",
+    "en": "Dark bathroom with a bathtub"
+   },
+   "note": {
+    "pl": "Gotowa łazienka po montażu.",
+    "ru": "Готовый санузел после монтажа.",
+    "uk": "Готовий санвузол після монтажу.",
+    "en": "The finished bathroom."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/Cv6g3C2vLnG/",
+   "date": 1691993328,
+   "images": [
+    {
+     "src": "/media/works/ciemna-lazienka/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/ciemna-lazienka/clip.mp4",
+   "videoMB": 0.41
+  },
+  {
+   "slug": "podtynkowa-grohe",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Naprawa baterii podtynkowej GROHE",
+    "ru": "Ремонт встроенного смесителя GROHE",
+    "uk": "Ремонт вбудованого змішувача GROHE",
+    "en": "GROHE concealed mixer repair"
+   },
+   "note": {
+    "pl": "Naprawa baterii podtynkowej GROHE.",
+    "ru": "Ремонт встроенного смесителя GROHE.",
+    "uk": "Ремонт вбудованого змішувача GROHE.",
+    "en": "Repairing a GROHE concealed mixer."
+   },
+   "feature": true,
+   "ig": "https://www.instagram.com/reel/DGN4nRUofyv/",
+   "date": 1739887994,
+   "images": [
+    {
+     "src": "/media/works/podtynkowa-grohe/cover.webp",
+     "w": 640,
+     "h": 1136
+    }
+   ],
+   "video": "/media/works/podtynkowa-grohe/clip.mp4",
+   "videoMB": 0.74
+  },
+  {
+   "slug": "grzejnik-robot",
+   "kind": "reel",
+   "cat": "heating",
+   "title": {
+    "pl": "Grzejniki pod robota sprzątającego",
+    "ru": "Радиаторы под робот-пылесос",
+    "uk": "Радіатори під робот-пилосос",
+    "en": "Radiators that clear a robot vacuum"
+   },
+   "note": {
+    "pl": "Podejście do grzejników ze ściany, żeby robot mógł swobodnie przejeżdżać pod spodem.",
+    "ru": "Подвод к радиаторам из стены, чтобы робот-пылесос беспрепятственно проезжал под ними.",
+    "uk": "Підведення до радіаторів зі стіни, щоб робот-пилосос вільно проїжджав під ними.",
+    "en": "Feeds come out of the wall so the robot vacuum can pass under the radiators."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DQq8Fq2DR-T/",
+   "date": 1762337769,
+   "images": [
+    {
+     "src": "/media/works/grzejnik-robot/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/grzejnik-robot/clip.mp4",
+   "videoMB": 5.33
+  },
+  {
+   "slug": "bateria-bez-nakretek",
+   "kind": "reel",
+   "cat": "mixers",
+   "title": {
+    "pl": "Bateria bez widocznych nakrętek",
+    "ru": "Смеситель без видимых гаек",
+    "uk": "Змішувач без видимих гайок",
+    "en": "A mixer with no visible nuts"
+   },
+   "note": {
+    "pl": "Montaż baterii, w której nie widać nakrętek.",
+    "ru": "Смеситель, в котором не видны гайки.",
+    "uk": "Змішувач, у якому не видно гайок.",
+    "en": "A faucet whose nuts stay hidden."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DQ7hJgljc7h/",
+   "date": 1762893826,
+   "images": [
+    {
+     "src": "/media/works/bateria-bez-nakretek/cover.webp",
+     "w": 640,
+     "h": 1136
+    }
+   ],
+   "video": "/media/works/bateria-bez-nakretek/clip.mp4",
+   "videoMB": 2.11
+  },
+  {
+   "slug": "zmiekczanie-wody",
+   "kind": "reel",
+   "cat": "water",
+   "title": {
+    "pl": "Zmiękczacz wody w mieszkaniu",
+    "ru": "Система умягчения воды",
+    "uk": "Система пом'якшення води",
+    "en": "Water softener in a flat"
+   },
+   "note": {
+    "pl": "Podłączenie systemu zmiękczania wody w mieszkaniu.",
+    "ru": "Подключение системы умягчения воды в квартире.",
+    "uk": "Підключення системи пом'якшення води у квартирі.",
+    "en": "Connecting a water-softening system in a flat."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DVUe2jkDc3V/",
+   "date": 1772321510,
+   "images": [
+    {
+     "src": "/media/works/zmiekczanie-wody/cover.webp",
+     "w": 640,
+     "h": 1136
+    }
+   ],
+   "video": "/media/works/zmiekczanie-wody/clip.mp4",
+   "videoMB": 2.79
+  },
+  {
+   "slug": "roca-wc-umywalka",
+   "kind": "reel",
+   "cat": "toilets",
+   "title": {
+    "pl": "WC Roca z umywalką",
+    "ru": "Унитаз Roca, совмещённый с умывальником",
+    "uk": "Унітаз Roca, поєднаний з умивальником",
+    "en": "Roca WC with built-in basin"
+   },
+   "note": {
+    "pl": "Podwieszana toaleta połączona z umywalką Roca.",
+    "ru": "Подвесной унитаз, совмещённый с умывальником Roca.",
+    "uk": "Підвісний унітаз, поєднаний з умивальником Roca.",
+    "en": "A wall-hung Roca toilet combined with a hand basin."
+   },
+   "feature": false,
+   "ig": "https://www.instagram.com/reel/DSm2NmnDV8U/",
+   "date": 1766495492,
+   "images": [
+    {
+     "src": "/media/works/roca-wc-umywalka/cover.webp",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "video": "/media/works/roca-wc-umywalka/clip.mp4",
+   "videoMB": 2.58
+  }
+ ],
+ "stills": {
+  "siarhei-shower": {
+   "src": "/media/stills/siarhei-shower.webp",
+   "w": 1000,
+   "h": 1250
+  },
+  "siarhei-selfie": {
+   "src": "/media/stills/siarhei-selfie.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "siarhei-showroom": {
+   "src": "/media/stills/siarhei-showroom.webp",
+   "w": 1000,
+   "h": 1250
+  },
+  "siarhei-tools": {
+   "src": "/media/stills/siarhei-tools.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "process-roughin": {
+   "src": "/media/stills/process-roughin.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "siarhei-work": {
+   "src": "/media/stills/siarhei-work.webp",
+   "w": 640,
+   "h": 1136
+  },
+  "siarhei-basement": {
+   "src": "/media/stills/siarhei-basement.webp",
+   "w": 640,
+   "h": 1136
+  },
+  "process-pipes": {
+   "src": "/media/stills/process-pipes.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "process-walls": {
+   "src": "/media/stills/process-walls.webp",
+   "w": 1000,
+   "h": 1246
+  },
+  "process-tece": {
+   "src": "/media/stills/process-tece.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "helper-cat-1": {
+   "src": "/media/stills/helper-cat-1.webp",
+   "w": 1000,
+   "h": 1250
+  },
+  "helper-cat-2": {
+   "src": "/media/stills/helper-cat-2.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "helper-dog-1": {
+   "src": "/media/stills/helper-dog-1.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "helper-cat-3": {
+   "src": "/media/stills/helper-cat-3.webp",
+   "w": 720,
+   "h": 1280
+  },
+  "helper-cat-4": {
+   "src": "/media/stills/helper-cat-4.webp",
+   "w": 1000,
+   "h": 1778
+  },
+  "helper-dog-2": {
+   "src": "/media/stills/helper-dog-2.webp",
+   "w": 720,
+   "h": 1280
+  },
+  "clog-siphon": {
+   "src": "/media/stills/clog-siphon.webp",
+   "w": 720,
+   "h": 1280
+  },
+  "kitchen-sink": {
+   "src": "/media/stills/kitchen-sink.webp",
+   "w": 320,
+   "h": 568
+  }
+ }
+}
