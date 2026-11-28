@@ -35,5 +35,6 @@ src/lib                    i18n, copy, site (contacts), content (works.json), mo
 Don't name an import `process` (it broke the build once: Next replaces `process.*`).
 
 ## Rules
+- GitHub: plvn-code/hydraulik (public, main) — commit and push after each finished task. No Vercel yet.
 - Check 390 px and 1440 px after visible changes.
 - Search indexing off until `NEXT_PUBLIC_SITE_LIVE=1`.
