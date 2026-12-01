@@ -37,6 +37,7 @@ src/lib                    i18n, copy, site (contacts + Google link), content (w
 Don't name an import `process` (it broke the build once: Next replaces `process.*`).
 
 ## Rules
-- GitHub: plvn-code/hydraulik (public, main) — commit and push after each finished task. No Vercel yet.
+- GitHub: plvn-code/hydraulik (public, main) — commit and push after each finished task.
+- Vercel: account **vladgogal** (`vercel --global-config ~/.vercel-crm deploy --prod --yes` from this folder), project hydraulik-warszawa → https://hydraulik-warszawa.vercel.app (hydraulik.vercel.app belongs to someone else). CLI deploys only, no git link — deploy when the user asks. Indexing off (noindex) until NEXT_PUBLIC_SITE_LIVE=1.
 - Check 390 px and 1440 px after visible changes.
 - Search indexing off until `NEXT_PUBLIC_SITE_LIVE=1`.
