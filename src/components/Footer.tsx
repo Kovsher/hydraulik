@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { contact, role, services, ui } from "@/lib/copy";
 import { href, type Lang } from "@/lib/i18n";
-import { site } from "@/lib/site";
+import { site, whatsappText } from "@/lib/site";
+import { RatingChip } from "./Contact";
 import { Icon } from "./Icons";
 import { LogoMark } from "./Logo";
 import { MadeBy } from "./MadeBy";
@@ -19,7 +20,8 @@ export function Footer({ lang }: { lang: Lang }) {
               <span>{role[lang]}</span>
             </span>
           </Link>
-          <p>{ui.urgent[lang]}. {contact.sub[lang]}</p>
+          <p>{ui.urgent[lang]}</p>
+          <RatingChip lang={lang} className="footer-rating" />
           <div className="footer-socials">
             <a href={site.instagram} target="_blank" rel="noopener noreferrer">
               <Icon name="instagram" size={15} /> Instagram
@@ -31,26 +33,19 @@ export function Footer({ lang }: { lang: Lang }) {
         </div>
         <div className="footer-col">
           <h3>{ui.nav.services[lang]}</h3>
-          {services.slice(0, 9).map((s) => (
-            <Link key={s.id} href={href(lang, `/services#${s.id}`)}>
+          {services.map((s) => (
+            <Link key={s.id} href={`/${lang}#${s.id}`}>
               {s.title[lang]}
             </Link>
           ))}
-        </div>
-        <div className="footer-col">
-          <h3>{ui.menu[lang]}</h3>
-          <Link href={href(lang)}>{ui.nav.home[lang]}</Link>
-          <Link href={href(lang, "/services")}>{ui.nav.services[lang]}</Link>
           <Link href={href(lang, "/works")}>{ui.nav.works[lang]}</Link>
-          <Link href={href(lang, "/about")}>{ui.nav.about[lang]}</Link>
-          <Link href={href(lang, "/contact")}>{ui.nav.contact[lang]}</Link>
         </div>
         <div className="footer-col footer-contact">
           <h3>{ui.nav.contact[lang]}</h3>
           <a href={site.phoneHref} className="footer-phone">
             {site.phone}
           </a>
-          <a href={site.whatsapp} target="_blank" rel="noopener noreferrer">
+          <a href={whatsappText(contact.waGreeting[lang])} target="_blank" rel="noopener noreferrer">
             <Icon name="whatsapp" size={16} /> WhatsApp
           </a>
           <a href={site.telegram} target="_blank" rel="noopener noreferrer">

@@ -10,6 +10,8 @@ export const site = {
   instagramHandle: "@siarheihydraulik",
   facebook: "https://www.facebook.com/profile.php?id=100093424526928",
   city: "Warszawa",
+  /** Google Business profile "santehnik-warszawa" — 5.0 from 235 reviews on 2026-12-01 (see src/content/reviews.json). */
+  google: "https://maps.app.goo.gl/3EDqLtfALwFX8R2ZA",
 };
 
 export const whatsappText = (text: string) => `${site.whatsapp}?text=${encodeURIComponent(text)}`;

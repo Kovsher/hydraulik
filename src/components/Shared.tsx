@@ -2,7 +2,7 @@ import { contact, ui } from "@/lib/copy";
 import type { Lang } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { Icon } from "./Icons";
-import { LeadForm } from "./LeadForm";
+import { Messengers, RatingChip } from "./Contact";
 import { WaterCaustics } from "./WaterCaustics";
 
 export function Marquee({ items, outline = false, reverse = false, label }: { items: string[]; outline?: boolean; reverse?: boolean; label?: string }) {
@@ -64,48 +64,28 @@ export function PageHero({ eyebrow, title, accent, sub, children }: { eyebrow: s
   );
 }
 
-/** Closing band of every page: animated water, a big phone and the short form. */
+/** Closing band of every page: animated water, WhatsApp/Telegram first, then the phone. */
 export function ContactBand({ lang, id }: { lang: Lang; id?: string }) {
   return (
     <section className="contact-band" id={id}>
       <WaterCaustics />
       <div className="contact-veil" aria-hidden="true" />
-      <div className="container contact-grid">
-        <div data-reveal>
-          <p className="eyebrow">{contact.eyebrow[lang]}</p>
-          <h2 className="h2">
-            {contact.title[lang]}
-            <br />
-            <span className="accent">{contact.accent[lang]}</span>
-          </h2>
-          <p className="section-sub">{contact.sub[lang]}</p>
-          <a href={site.phoneHref} className="contact-phone">
-            <small>
-              <i className="pulse" aria-hidden="true" /> {ui.urgent[lang]}
-            </small>
-            <Icon name="phone" size={30} /> {site.phone}
-          </a>
-          <div className="contact-messengers">
-            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="messenger">
-              <Icon name="whatsapp" size={22} />
-              <span>
-                WhatsApp
-                <small>{site.phone}</small>
-              </span>
-            </a>
-            <a href={site.telegram} target="_blank" rel="noopener noreferrer" className="messenger">
-              <Icon name="telegram" size={22} />
-              <span>
-                Telegram
-                <small>{site.telegramHandle}</small>
-              </span>
-            </a>
-          </div>
+      <div className="container contact-inner" data-reveal>
+        <p className="eyebrow">{contact.eyebrow[lang]}</p>
+        <h2 className="contact-title">
+          {contact.title[lang]} <span className="accent">{contact.accent[lang]}</span>
+        </h2>
+        <p className="section-sub">{contact.sub[lang]}</p>
+        <div className="contact-cta">
+          <Messengers lang={lang} />
         </div>
-        <div className="contact-card" data-reveal style={{ transitionDelay: "120ms" }}>
-          <h3 className="contact-card-title">{contact.formTitle[lang]}</h3>
-          <LeadForm lang={lang} source="contact-band" />
-        </div>
+        <a href={site.phoneHref} className="contact-phone">
+          <small>
+            <i className="pulse" aria-hidden="true" /> {contact.orCall[lang]} · {ui.urgent[lang]}
+          </small>
+          <Icon name="phone" size={30} /> {site.phone}
+        </a>
+        <RatingChip lang={lang} className="contact-rating" />
       </div>
     </section>
   );

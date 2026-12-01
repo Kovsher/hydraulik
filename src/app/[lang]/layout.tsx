@@ -6,11 +6,11 @@ import { Effects } from "@/components/Effects";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Intro } from "@/components/Intro";
-import { LeadModal } from "@/components/LeadModal";
 import { MobileBar } from "@/components/MobileBar";
 import { meta, ui } from "@/lib/copy";
 import { isLang, locales, ogLocale, type Lang } from "@/lib/i18n";
 import { site } from "@/lib/site";
+import reviews from "@/content/reviews.json";
 import "../globals.css";
 
 const display = Geologica({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-display", display: "swap" });
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: { default: meta.title[lang], template: `%s — ${lang === "pl" ? "Hydraulik Warszawa" : lang === "en" ? "Plumber Warsaw" : lang === "ru" ? "Сантехник Варшава" : "Сантехнік Варшава"}` },
     description: meta.description[lang],
     alternates: { canonical: `/${lang}`, languages: Object.fromEntries(locales.map((l) => [l, `/${l}`])) },
-    openGraph: { type: "website", locale: ogLocale[lang], siteName: "Hydraulik Warszawa", images: ["/media/works/zlote-kabiny/01.webp"] },
+    openGraph: { type: "website", locale: ogLocale[lang], siteName: "Hydraulik Warszawa", images: ["/media/hero-site-poster.webp"] },
     // Stays out of search until the client approves the launch.
     robots: process.env.NEXT_PUBLIC_SITE_LIVE === "1" ? undefined : { index: false, follow: false },
   };
@@ -49,7 +49,8 @@ export default async function RootLayout({ children, params }: { children: React
     name: "Hydraulik Warszawa — Siarhei",
     url: site.url,
     telephone: "+48576405380",
-    areaServed: "Warszawa",
+    areaServed: ["Warszawa", "Warsaw metropolitan area"],
+    aggregateRating: { "@type": "AggregateRating", ratingValue: reviews.rating, reviewCount: reviews.count },
     address: { "@type": "PostalAddress", addressLocality: "Warszawa", addressCountry: "PL" },
     sameAs: [site.instagram, site.facebook],
   };
@@ -67,7 +68,6 @@ export default async function RootLayout({ children, params }: { children: React
         <Header lang={lang} />
         <main id="main">{children}</main>
         <Footer lang={lang} />
-        <LeadModal lang={lang} />
         <MobileBar lang={lang} />
         <CursorLabel />
         <Effects />

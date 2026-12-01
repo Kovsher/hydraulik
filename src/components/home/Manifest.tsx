@@ -1,9 +1,12 @@
 "use client";
 
 import { useRef } from "react";
-import { home } from "@/lib/copy";
+import data from "@/content/reviews.json";
+import { home, ui } from "@/lib/copy";
 import type { Lang } from "@/lib/i18n";
 import { useScrollProgress } from "@/lib/motion";
+import { site } from "@/lib/site";
+import { Stars } from "../Contact";
 import { Icon } from "../Icons";
 
 /** Statement whose words light up one by one as it scrolls past, then the key facts. */
@@ -25,7 +28,7 @@ export function Manifest({ lang }: { lang: Lang }) {
   );
 
   return (
-    <section className="manifest" id="about-me">
+    <section className="manifest" id="about">
       <div className="container">
         <p className="eyebrow" data-reveal>
           {home.manifestEyebrow[lang]}
@@ -40,22 +43,34 @@ export function Manifest({ lang }: { lang: Lang }) {
           </p>
         </div>
         <ul className="facts">
-          {home.facts.map((f, i) => (
-            <li key={i} data-reveal style={{ transitionDelay: `${i * 70}ms` }}>
-              <strong data-count={f.value} data-suffix={f.suffix}>
-                {f.value}
-                {f.suffix}
-              </strong>
-              <span>{f.label[lang]}</span>
-            </li>
-          ))}
+          <li data-reveal>
+            <strong data-count={12} data-suffix="+">
+              12+
+            </strong>
+            <span>{home.facts.years[lang]}</span>
+          </li>
+          <li data-reveal style={{ transitionDelay: "70ms" }}>
+            <a href={site.google} target="_blank" rel="noopener noreferrer" className="fact-link">
+              <strong>{data.rating.toLocaleString(lang, { minimumFractionDigits: 1 })}</strong>
+              <Stars size={15} />
+              <span>
+                {data.count} {ui.rating[lang]}
+              </span>
+            </a>
+          </li>
+          <li data-reveal style={{ transitionDelay: "140ms" }}>
+            <strong data-count={150} data-suffix="+">
+              150+
+            </strong>
+            <span>{home.facts.jobs[lang]}</span>
+          </li>
           <li data-reveal style={{ transitionDelay: "210ms" }} className="fact-icon">
             <Icon name="shield" size={44} />
-            <span>{home.factWarranty[lang]}</span>
+            <span>{home.facts.warranty[lang]}</span>
           </li>
           <li data-reveal style={{ transitionDelay: "280ms" }} className="fact-icon">
-            <Icon name="bolt" size={44} />
-            <span>{home.factUrgent[lang]}</span>
+            <Icon name="pin" size={44} />
+            <span>{home.facts.area[lang]}</span>
           </li>
         </ul>
       </div>

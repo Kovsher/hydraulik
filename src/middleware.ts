@@ -22,7 +22,9 @@ function pick(req: NextRequest): Lang {
 }
 
 /** Pages that exist inside every language. Anything else gets the 404 page with a real 404 status. */
-const PAGES = new Set(["", "/services", "/works", "/about", "/contact"]);
+const PAGES = new Set(["", "/works"]);
+/** Pages that existed before the client's 2026-12-01 edits now live as sections of the home page. */
+const MOVED: Record<string, string> = { "/services": "#services", "/about": "#about", "/contact": "#contact" };
 
 export function middleware(req: NextRequest) {
   const { pathname, search } = req.nextUrl;
@@ -30,6 +32,7 @@ export function middleware(req: NextRequest) {
   if (isLang(first)) {
     const rest = pathname.slice(first.length + 1).replace(/\/$/, "");
     if (PAGES.has(rest)) return NextResponse.next();
+    if (MOVED[rest]) return NextResponse.redirect(new URL(`/${first}${MOVED[rest]}`, req.url), 308);
     const url = req.nextUrl.clone();
     url.pathname = `/${first}/e404`;
     return NextResponse.rewrite(url, { status: 404 });

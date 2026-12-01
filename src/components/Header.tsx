@@ -5,12 +5,18 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { contact, ui } from "@/lib/copy";
 import { href, LANG_COOKIE, langLabel, langName, locales, switchPath, type Lang } from "@/lib/i18n";
-import { site } from "@/lib/site";
+import { site, whatsappText } from "@/lib/site";
 import { Icon } from "./Icons";
-import { LeadButton } from "./LeadModal";
 import { Logo } from "./Logo";
 
-const links = ["services", "works", "about", "contact"] as const;
+/** One-page site: sections on the home page, plus the separate portfolio page. */
+const links = [
+  { k: "services", to: "/#services" },
+  { k: "works", to: "/works" },
+  { k: "reviews", to: "/#reviews" },
+  { k: "contact", to: "/#contact" },
+] as const;
+const linkHref = (lang: Lang, to: string) => (to.startsWith("/#") ? `/${lang}${to.slice(1)}` : href(lang, to));
 
 const remember = (l: Lang) => {
   document.cookie = `${LANG_COOKIE}=${l}; path=/; max-age=31536000; samesite=lax`;
@@ -99,10 +105,10 @@ export function Header({ lang }: { lang: Lang }) {
             <Logo sub={lang === "pl" ? "Hydraulik · Warszawa" : lang === "en" ? "Plumber · Warsaw" : lang === "ru" ? "Сантехник · Варшава" : "Сантехнік · Варшава"} />
           </Link>
           <nav className="header-nav" aria-label="Menu">
-            {links.map((k) => {
-              const to = href(lang, `/${k}`);
+            {links.map(({ k, to }) => {
+              const url = linkHref(lang, to);
               return (
-                <Link key={k} href={to} className={pathname.startsWith(to) ? "is-active" : undefined}>
+                <Link key={k} href={url} className={pathname === url ? "is-active" : undefined}>
                   {ui.nav[k][lang]}
                 </Link>
               );
@@ -116,9 +122,12 @@ export function Header({ lang }: { lang: Lang }) {
               {site.phone}
             </a>
             <LangSwitch lang={lang} />
-            <LeadButton lang={lang} className="btn btn-primary btn-sm header-cta">
-              {ui.order[lang]}
-            </LeadButton>
+            <a href={whatsappText(contact.waGreeting[lang])} target="_blank" rel="noopener noreferrer" className="btn btn-wa btn-sm header-cta">
+              <Icon name="whatsapp" size={17} /> WhatsApp
+            </a>
+            <a href={site.telegram} target="_blank" rel="noopener noreferrer" className="btn btn-tg btn-sm header-cta header-tg" aria-label="Telegram">
+              <Icon name="telegram" size={17} />
+            </a>
             <button type="button" className="header-burger" aria-label={ui.menu[lang]} aria-expanded={menu} aria-controls="mobileMenu" onClick={() => setMenu((v) => !v)}>
               <span className={`burger${menu ? " is-x" : ""}`} aria-hidden="true">
                 <i />
@@ -131,8 +140,8 @@ export function Header({ lang }: { lang: Lang }) {
 
       <div id="mobileMenu" className={`mobile-menu${menu ? " is-open" : ""}`} aria-hidden={!menu} inert={!menu}>
         <nav>
-          {[...links].map((k, i) => (
-            <Link key={k} href={href(lang, `/${k}`)} style={{ transitionDelay: menu ? `${120 + i * 60}ms` : "0ms" }}>
+          {links.map(({ k, to }, i) => (
+            <Link key={k} href={linkHref(lang, to)} onClick={() => setMenu(false)} style={{ transitionDelay: menu ? `${120 + i * 60}ms` : "0ms" }}>
               <span className="mono">0{i + 1}</span> {ui.nav[k][lang]}
             </Link>
           ))}
@@ -142,16 +151,13 @@ export function Header({ lang }: { lang: Lang }) {
           <a href={site.phoneHref} className="mobile-menu-phone">
             {site.phone}
           </a>
-          <p>{contact.phoneSmall[lang]} · {ui.urgent[lang]}</p>
-          <div className="chip-row">
-            <a className="chip" href={site.whatsapp} target="_blank" rel="noopener noreferrer">
-              <Icon name="whatsapp" size={16} /> WhatsApp
+          <p>{ui.urgent[lang]}</p>
+          <div className="messengers">
+            <a className="btn btn-wa" href={whatsappText(contact.waGreeting[lang])} target="_blank" rel="noopener noreferrer">
+              <Icon name="whatsapp" size={18} /> WhatsApp
             </a>
-            <a className="chip" href={site.telegram} target="_blank" rel="noopener noreferrer">
-              <Icon name="telegram" size={16} /> Telegram
-            </a>
-            <a className="chip" href={site.instagram} target="_blank" rel="noopener noreferrer">
-              <Icon name="instagram" size={16} /> Instagram
+            <a className="btn btn-tg" href={site.telegram} target="_blank" rel="noopener noreferrer">
+              <Icon name="telegram" size={18} /> Telegram
             </a>
           </div>
         </div>

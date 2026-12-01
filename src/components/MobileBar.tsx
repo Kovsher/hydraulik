@@ -1,16 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ui } from "@/lib/copy";
+import { contact, ui } from "@/lib/copy";
 import type { Lang } from "@/lib/i18n";
-import { site } from "@/lib/site";
+import { site, whatsappText } from "@/lib/site";
 import { Icon } from "./Icons";
-import { LeadButton } from "./LeadModal";
 
-/** Phone-only action bar: call, WhatsApp or request — hidden where a form is already on screen. */
+/** Phone-only action bar: call, Telegram, WhatsApp — hidden over the contact band and footer. */
 export function MobileBar({ lang }: { lang: Lang }) {
   const [scrolled, setScrolled] = useState(false);
-  const [formVisible, setFormVisible] = useState(false);
+  const [hidden, setHidden] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > window.innerHeight * 0.5);
@@ -22,9 +21,9 @@ export function MobileBar({ lang }: { lang: Lang }) {
         if (e.isIntersecting) seen.add(e.target);
         else seen.delete(e.target);
       }
-      setFormVisible(seen.size > 0);
+      setHidden(seen.size > 0);
     });
-    const watch = () => document.querySelectorAll(".contact-band, .contact-page, .footer").forEach((el) => io.observe(el));
+    const watch = () => document.querySelectorAll(".contact-band, .footer").forEach((el) => io.observe(el));
     watch();
     const mo = new MutationObserver(watch);
     mo.observe(document.body, { childList: true, subtree: true });
@@ -36,16 +35,16 @@ export function MobileBar({ lang }: { lang: Lang }) {
   }, []);
 
   return (
-    <div className={`mobile-bar${scrolled && !formVisible ? " is-on" : ""}`}>
+    <div className={`mobile-bar${scrolled && !hidden ? " is-on" : ""}`}>
       <a href={site.phoneHref} className="btn btn-glass mobile-bar-icon" aria-label={ui.call[lang]}>
         <Icon name="phone" size={20} />
       </a>
-      <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-glass mobile-bar-icon" aria-label="WhatsApp">
-        <Icon name="whatsapp" size={20} />
+      <a href={site.telegram} target="_blank" rel="noopener noreferrer" className="btn btn-tg mobile-bar-icon" aria-label="Telegram">
+        <Icon name="telegram" size={20} />
       </a>
-      <LeadButton className="btn btn-primary">
-        {ui.order[lang]} <Icon name="arrow" size={18} />
-      </LeadButton>
+      <a href={whatsappText(contact.waGreeting[lang])} target="_blank" rel="noopener noreferrer" className="btn btn-wa">
+        <Icon name="whatsapp" size={19} /> {ui.whatsapp[lang]}
+      </a>
     </div>
   );
 }

@@ -6,7 +6,7 @@ import type { Lang } from "@/lib/i18n";
 import { reducedMotion, useScrollProgress } from "@/lib/motion";
 import { site } from "@/lib/site";
 import { Icon } from "../Icons";
-import { LeadButton } from "../LeadModal";
+import { Messengers, RatingChip } from "../Contact";
 import { Words } from "../Shared";
 
 /**
@@ -133,9 +133,12 @@ export function Hero({ lang }: { lang: Lang }) {
         </div>
 
         <div className="container hero-content">
-          <p className="hero-badge fade-up">
-            <i className="pulse" aria-hidden="true" /> {ui.urgent[lang]}
-          </p>
+          <div className="hero-badges fade-up">
+            <p className="hero-badge">
+              <i className="pulse" aria-hidden="true" /> {ui.urgent[lang]}
+            </p>
+            <RatingChip lang={lang} />
+          </div>
           <h1 className="hero-title">
             <span className="hero-line">
               <Words text={home.heroTitle[0][lang]} />
@@ -149,12 +152,7 @@ export function Hero({ lang }: { lang: Lang }) {
               {home.heroLead[lang]}
             </p>
             <div className="hero-actions fade-up" style={{ "--fd": "0.65s" } as React.CSSProperties}>
-              <LeadButton className="btn btn-primary btn-lg">
-                {ui.order[lang]} <Icon name="arrow" size={18} />
-              </LeadButton>
-              <a href={site.phoneHref} className="btn btn-glass btn-lg">
-                <Icon name="phone" size={18} /> {site.phone}
-              </a>
+              <Messengers lang={lang} phone />
             </div>
           </div>
         </div>

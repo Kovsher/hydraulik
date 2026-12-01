@@ -39,14 +39,20 @@ def webp(src, dst, max_w):
     return im.size
 
 
-def fetch(url, dst):
+def fetch(url, dst, tries=4):
     if os.path.exists(dst):
         return
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=120) as r, open(dst + ".part", "wb") as f:
-        while chunk := r.read(1 << 20):
-            f.write(chunk)
-    os.rename(dst + ".part", dst)
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r, open(dst + ".part", "wb") as f:
+                while chunk := r.read(1 << 20):
+                    f.write(chunk)
+            os.rename(dst + ".part", dst)
+            return
+        except OSError as e:
+            print("retry", os.path.basename(dst), e)
+    raise SystemExit(f"could not download {dst}")
 
 
 def clip(src, dst, seconds=30, width=540, audio=True):
