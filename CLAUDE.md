@@ -19,7 +19,7 @@ open -a "Google Chrome" http://localhost:3039
 `node_modules` is a symlink to `~/Desktop/nudes/node_modules` (same package.json) — the user's disk is tight. ffmpeg comes from `imageio-ffmpeg` in that venv. No animation libraries: CSS + `src/lib/motion.ts` + `src/components/Effects.tsx`.
 
 ## Content rules
-- **Never invent facts.** Known: 12+ years, Warsaw + suburbs, parts on hand / buys materials, warranty on work (no term), urgent call-outs, Google 5.0 from 235 reviews (2026-12-01). Unknown: prices, hours, warranty length, company name/NIP.
+- **Never invent facts.** Known: 12+ years, Warsaw + suburbs, parts on hand / buys materials, warranty on work (no term), urgent call-outs, issues invoices (faktura — client, 2026-12-02), Google 5.0 from 235 reviews (2026-12-01). Unknown: prices, hours, warranty length, company name/NIP.
 - `scripts/works.py` = portfolio source (22 jobs in clogs / mixers / toilets / showers / water). Titles are translations of his own IG captions. `feature=True` jobs lead, in file order (home shows 8).
 - `src/content/reviews.json` = 19 hand-picked Google reviews, **original text, never edited**, with `lang` (pl/ru/en); rating + count snapshot. Full export in `research/google-reviews.json` (235, originals). Re-scrape: open the maps link in the logged-in Playwright Chrome, Reviews tab, scroll `div.m6QErb`, click "Посмотреть оригинал" + "Ещё", read `.jftiEf`.
 - `research/ig.json` = scraped IG (refreshed 2026-12-01). To add jobs: re-capture IG (graphql interception), download covers to `research/stage/covers`, edit `works.py`, run `build.py`, delete `research/stage`.

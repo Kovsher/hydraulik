@@ -62,12 +62,13 @@ export const home = {
   ),
   heroReel: L("Świeża realizacja", "Свежая работа", "Свіжа робота", "Latest job"),
   onSite: L("Na obiekcie · Warszawa", "На объекте · Варшава", "На об'єкті · Варшава", "On site · Warsaw"),
+  /** Captions over the hero montage, one per scene (client's wording, 2026-12-02). */
   heroScenes: [
-    L("Cięcie rur na budowie", "Резка труб на объекте", "Різання труб на об'єкті", "Cutting pipes on site"),
-    L("Montaż instalacji", "Монтаж трубопровода", "Монтаж трубопроводу", "Fitting the pipework"),
-    L("Podłączenie pod zlewem", "Подключение под мойкой", "Підключення під мийкою", "Hooking up under the sink"),
-    L("Przycinanie rury na wymiar", "Распил трубы по размеру", "Розпил труби в розмір", "Cutting pipe to size"),
-    L("Naprawa armatury", "Ремонт арматуры", "Ремонт арматури", "Fixing the fittings"),
+    L("Naprawa i wymiana armatury", "Ремонт и замена сантехники", "Ремонт і заміна сантехніки", "Fixture repair & replacement"),
+    L("Zatory", "Засоры", "Засмічення", "Blockages"),
+    L("Przecieki", "Протечки", "Протікання", "Leaks"),
+    L("Gwarancja", "Гарантия", "Гарантія", "Warranty"),
+    L("Faktura", "Фактура", "Фактура", "Invoice (faktura)"),
   ],
 
   problemsTitle: L("Co się stało?", "Что случилось?", "Що сталося?", "What happened?"),
