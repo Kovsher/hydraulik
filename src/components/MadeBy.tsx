@@ -1,14 +1,14 @@
 /**
- * "Made by superio" credit — the studio that built the site.
- * Same mark as on the other client sites. Monochrome here; the Superio orange shows only on hover/focus.
+ * "Developed by superio" credit — the studio that built the site (user's request 2026-12-03).
+ * Superio mark in brand colours: hexagon outline, white S, orange square.
  */
 export function MadeBy({ label }: { label: string }) {
   return (
     <span className="made-by" tabIndex={0} aria-label={label}>
       <span className="made-by-label" aria-hidden="true">
-        Made by
+        Developed by
       </span>
-      <svg className="made-by-mark" viewBox="262 196 730 830" width="20" height="23" aria-hidden="true">
+      <svg className="made-by-mark" viewBox="262 196 730 830" width="30" height="34" aria-hidden="true">
         <path className="made-by-hex" d="M627 238L950 415V795L627 975L304 795V415Z" fill="none" strokeWidth="56" strokeLinejoin="round" />
         <path
           fill="currentColor"
