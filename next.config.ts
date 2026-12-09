@@ -24,8 +24,9 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  output: "export",
   poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"], qualities: [75, 85] },
+  images: { unoptimized: true, formats: ["image/avif", "image/webp"], qualities: [75, 85] },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
